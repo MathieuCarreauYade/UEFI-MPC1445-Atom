@@ -3,7 +3,6 @@
 ## Contexte
 Ce projet a pour but d’explorer, comprendre et adapter un firmware UEFI open source (notamment Tianocore EDK II) afin de le personnaliser au maximum pour le PC portable Polaroid MPC1445 Atom. L’objectif est d’alléger le firmware en ne conservant que les modules nécessaires, d’améliorer les performances au démarrage, et de maîtriser le processus d’amorçage du système (notamment Debian).
 
-Ce travail s’inscrit dans un cadre pédagogique et pratique, en phase avec une formation universitaire en mathématiques et informatique, et en parallèle d’un autre projet multi-boot pour machine HP ProDesk.
 
 ## Objectifs
 
